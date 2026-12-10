@@ -27,33 +27,41 @@ h1 {
   word-break: break-all;
 }
 
-.row {
-  margin: 8px -16px;
+.section {
+  text-align: center;
+  padding: 100px;
+  font-family: monospace, Verdana, "Lucida Console"
+  width: 400px;
 }
 
-/* Add padding BETWEEN each column */
-.row,
-.row > .column {
-  padding: 8px;
+div.gallery {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 200px;
+  width: 800px;
+  height: 700px;
+  display: block
 }
 
-/* Create four equal columns that floats next to each other */
-.column {
-  float: left;
-  width: 50%;
+div.gallery img {
+  max-height: 100%;
+  max-width: 800px;
+  margin: auto;
+  display: block;
+}
+  
+div.desc {
+  padding: 15px;
+  text-align: center;
 }
 
-/* Clear floats after rows */ 
-.row:after {
-  content: "";
-  display: table;
-  clear: both;
-}
-
-/* Content */
-.content {
-  background-color: white;
-  padding: 10px;
+aside {
+  width: 60%;
+  padding-left: 15px;
+  padding-botton: 70px;
+  margin: auto;
+  font-style: italic;
+  font-size: 20px;
 }
   
 .right {
