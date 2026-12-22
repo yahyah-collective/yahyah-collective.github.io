@@ -1,3 +1,105 @@
+<!DOCTYPE html>
+<html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css?family=Bitcount Grid Double" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Anonymous Pro" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url('yahyah/switchcost.p2edit.png');
+  font-family: "Anonymous Pro";
+}
+
+/* Center website */
+.main {
+  max-width: 1600px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 50px;
+  word-break: break-all;
+}
+
+.row {
+  margin: 8px -16px;
+}
+
+/* Add padding BETWEEN each column */
+.row,
+.row > .column {
+  padding: 8px;
+}
+
+/* Create four equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 25%;
+}
+
+/* Clear floats after rows */ 
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Content */
+.content {
+  background-color: white;
+  padding: 10px;
+}
+
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25%;
+  margin: auto;
+  text-align: center;
+}
+
+.right video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Responsive layout - makes a two column-layout instead of four columns */
+@media screen and (max-width: 900px) {
+  .column {
+    width: 50%;
+  }
+}
+
+/* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+  .column {
+    width: 100%;
+  }
+}
+</style>
+</head>
+
+
+<!-- MAIN (Center website) -->
+<div class="main">
+  
+<div class="right">
+    <a href="index.html">
+      <video autoplay loop>
+      <source src="yahyah/ArrowAnimation.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+      </video>
+    </a>
+</div>
+
+<!-- Email Form Submission -->
 <div class="container">
   <h1>FormSubmit Demo</h1>
   <form target="_blank" action="https://formsubmit.co/yahyahcollective@gmail.com" method="POST">
@@ -17,3 +119,10 @@
     <button type="submit" class="btn btn-lg btn-dark btn-block">Submit Form</button>
   </form>
 </div>
+
+<!-- END MAIN -->
+</div>
+
+</body>
+</html>
+  
