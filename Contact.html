@@ -33,13 +33,6 @@ body {
   margin-right: 300px;
 }
 
-.form-group {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 75%;
-  margin: auto;
-  text-align: center;
   
 .right {
   display: flex;
@@ -55,16 +48,24 @@ body {
   height: auto;
 }
 
+.form-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 75%;
+  margin: auto;
+  text-align: center;
+  
 /* Responsive layout - makes a two column-layout instead of four columns */
 @media screen and (max-width: 900px) {
-  .column {
+  .form-group {
     width: 50%;
   }
 }
 
 /* Responsive layout - makes the two columns stack on top of each other instead of next to each other */
 @media screen and (max-width: 600px) {
-  .column {
+  .form-group {
     width: 100%;
   }
 }
