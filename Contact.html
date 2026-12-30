@@ -35,7 +35,7 @@ body {
   
 .right {
   display: flex;
-  align-items: left;
+  align-items: center;
   width: 25%;
   margin: 100px;
   text-align: center;
@@ -100,13 +100,10 @@ button {
 
 <!-- Email Form Submission -->
 <div class="container">
-  <div class="header">
-  <p float="center" display="block"> Let's Chat! </p>
-  </div>
   <form target="_blank" action="https://formsubmit.co/yahyahcollective@gmail.com" method="POST">
     <div class="form-group">
       <div class="form-row">
-        <div class="col">
+        <div class="col" width="75%">
           <input type="text" name="name" class="form-control" placeholder="Full Name" required>
         </div>
         <div class="col">
@@ -119,6 +116,10 @@ button {
     </div>
     <button type="submit" class="btn btn-lg btn-dark btn-block">Submit Form</button>
   </form>
+</div>
+
+<div class="header">
+  <p float="center" display="block"> Let's Chat! </p>
 </div>
 
 <!-- END MAIN -->
